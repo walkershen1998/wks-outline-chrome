@@ -1,0 +1,16 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "types": ["vitest/globals", "node"]
+  },
+  "include": [
+    "entrypoints/**/*.ts",
+    "components/**/*.ts",
+    "utils/**/*.ts",
+    "tests/**/*.ts",
+    "wxt.config.ts",
+    ".wxt/**/*.d.ts"
+  ]
+}

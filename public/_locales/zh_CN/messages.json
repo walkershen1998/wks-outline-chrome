@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "wks-outline-chrome"
+  },
+  "extDescription": {
+    "message": "自动梳理网页文章标题，并快速跳转到对应位置。"
+  },
+  "outlineTitle": {
+    "message": "文章大纲"
+  },
+  "expandOutline": {
+    "message": "展开大纲"
+  },
+  "collapseOutline": {
+    "message": "收起大纲"
+  },
+  "outlineSections": {
+    "message": "文章章节"
+  },
+  "emptyMessage": {
+    "message": "当前页面没有可用的标题"
+  },
+  "panelCreateError": {
+    "message": "无法创建文章大纲面板"
+  }
+}

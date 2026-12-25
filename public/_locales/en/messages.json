@@ -1,0 +1,26 @@
+{
+  "extName": {
+    "message": "wks-outline-chrome"
+  },
+  "extDescription": {
+    "message": "Automatically extract article headings and jump to sections quickly."
+  },
+  "outlineTitle": {
+    "message": "Outline"
+  },
+  "expandOutline": {
+    "message": "Expand outline"
+  },
+  "collapseOutline": {
+    "message": "Collapse outline"
+  },
+  "outlineSections": {
+    "message": "Article sections"
+  },
+  "emptyMessage": {
+    "message": "No headings found on this page"
+  },
+  "panelCreateError": {
+    "message": "Failed to create the outline panel"
+  }
+}
